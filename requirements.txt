@@ -1,0 +1,4 @@
+# Tests are stdlib-only. Deploy tooling uses web3 + eth-account
+# (see scripts/package.json for the genlayer-js side).
+web3>=8.0
+eth-account>=0.13

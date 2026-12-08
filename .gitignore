@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.participant-b-key.json
+*-key.json
+.deployer-key.json
+node_modules
+
+
+
+
+
+
+
+
